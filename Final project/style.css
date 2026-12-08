@@ -1,0 +1,180 @@
+/* ---------- Page ---------- */
+body {
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f1;
+    color: #222;
+    line-height: 1.6;
+}
+
+.content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    color: rgb(15, 44, 19);
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+}
+
+/* ---------- Images ---------- */
+.content > img {
+    display: block;
+    max-width: 100%;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Navigation bar ---------- */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: darkgreen;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    text-decoration: none;
+}
+
+nav li a:hover {
+    background-color: white;
+    color: darkgreen;
+}
+
+nav li a.active {
+    background-color: rgb(15, 44, 19);
+    border-bottom: 4px solid white;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* ---------- Button ---------- */
+.btn {
+    display: inline-block;
+    background-color: darkgreen;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin: 10px 0;
+}
+
+.btn:hover {
+    background-color: rgb(15, 44, 19);
+}
+
+.center {
+    text-align: center;
+}
+
+/* ---------- Table ---------- */
+table, th, td {
+    border: 1px solid rgb(15, 44, 19);
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+}
+
+th {
+    text-align: center;
+}
+
+thead {
+    background-color: rgb(15, 44, 19);
+    color: white;
+}
+
+table {
+    width: 600px;
+    max-width: 100%;
+    margin: 30px auto;
+    background-color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #e3eee3;
+}
+
+/* ---------- Lists ---------- */
+ol li {
+    margin-bottom: 8px;
+}
+
+/* ---------- Related articles ---------- */
+.articles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.related-article {
+    flex: 1;
+    min-width: 230px;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #dad8da;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.related-article:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.related-article p {
+    margin: 15px 0;
+    font-size: 14px;
+    text-align: left;
+}
+
+.related-article a {
+    text-decoration: none;
+    background-color: rgb(15, 44, 19);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.related-article a:hover {
+    background-color: darkgreen;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    clear: both;
+    margin-top: 40px;
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+    nav li {
+        float: none;
+    }
+}
